@@ -3,117 +3,140 @@ layout: post
 title: About
 permalink: /about/
 comments: true
-gallery_images:
-  - missionary.jpg
-  - john_tamara.jpg
-  - tamara_fam.jpg
-  - surf.jpg
-  - john_lora.jpg
-  - lora_fam.jpg
-  - lora_fam2.jpg
-  - pj_party.jpg
-  - trent_family.png
-  - claire.jpg
-  - grandkids.jpg
-  - farm.jpg
+show_reading_time: false
 ---
 
 <!-- markdownlint-disable MD033 -->
 
-## As a conversation Starter:
+## As a conversation Starter: 
+Here are some places I have been to (click on the boxes!)
 
-Here are some places I have lived. 
-
-<comment>
-Flags are made using Wikipedia images
-</comment>
-
-<!-- The OCS grid grammar styles the container; JavaScript uses its id to add locations. -->
 <div class="ocs__grid ocs__grid--card" id="grid_container">
     <!-- content will be added here by JavaScript -->
 </div>
-
 <script>
     // 1. Make a connection to the HTML container defined in the HTML div
-    var container = document.getElementById("grid_container"); // This container connects to the HTML div
+    var container = document.getElementById("grid_container");
 
-    // 2. Define a JavaScript object for our http source and our data rows for the Living in the World grid
+    // 2. Styles for the flip effect (kept here so the script is self-contained)
+    var style = document.createElement("style");
+    style.textContent = `
+        .flip-card { perspective: 1000px; cursor: pointer; min-height: 240px; }
+        .flip-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            min-height: inherit;
+            transition: transform 0.6s;
+            transform-style: preserve-3d;
+        }
+        .flip-card.flipped .flip-inner { transform: rotateY(180deg); }
+        .flip-front, .flip-back {
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+            box-sizing: border-box;
+        }
+        .flip-front { position: relative; min-height: inherit; }
+        .flip-back {
+            position: absolute;
+            inset: 0;
+            transform: rotateY(180deg);
+            overflow-y: auto;          /* scrolls if the notes are long */
+            padding: 12px;
+            text-align: left;
+            white-space: pre-wrap;     /* keeps your line breaks */
+            background: Canvas;
+            color: CanvasText;
+            border: 1px solid GrayText;
+        }
+    `;
+    document.head.appendChild(style);
+
+    // 3. Data rows. Put your info in "notes" (use \n for a new line).
     var http_source = "https://upload.wikimedia.org/wikipedia/commons/";
     var living_in_the_world = [
-        {"flag": "0/01/Flag_of_California.svg", "greeting": "Hey", "description": "California - forever"},
-        {"flag": "b/b9/Flag_of_Oregon.svg", "greeting": "Hi", "description": "Oregon - 9 years"},
-        {"flag": "b/be/Flag_of_England.svg", "greeting": "Alright mate", "description": "England - 2 years"},
-        {"flag": "e/ef/Flag_of_Hawaii.svg", "greeting": "Aloha", "description": "Hawaii - 2 years"},
+        {"flag": "a/a4/Flag_of_the_United_States.svg", "greeting": "Hey", "description": "United States - forever",
+         "name": "United States", "notes": "In total, I've been to 14 states and Puerto Rico. I most enjoyed Hawaii and Alaska."},
+        {"flag": "9/9e/Flag_of_Japan.svg", "greeting": "Konnichiwa", "description": "Japan - 2 weeks",
+         "name": "Japan", "notes": "This is my favorite trip I've ever taken, and I've been lucky to have taken so many."},
+        {"flag": "f/fa/Flag_of_the_People%27s_Republic_of_China.svg", "greeting": "Nǐ hǎo", "description": "China - 1 week",
+         "name": "China", "notes": "I went over Thanksgiving break, and it was amazing. The people and culture are very respectful, but the language barrier was so difficult to work with."},
+        {"flag": "f/f2/Flag_of_Costa_Rica.svg", "greeting": "Pura vida", "description": "Costa Rica - 2 weeks",
+         "name": "Costa Rica", "notes": "I travelled when I was really young, but the trip was still memorable. It was in the summer. The thing I mostly remember is throwing up."},
+        {"flag": "0/03/Flag_of_Italy.svg", "greeting": "Ciao", "description": "Italy - 1 week",
+         "name": "Italy", "notes": "This trip was merged with my Spain trip, but we went to 5 cities through Italy. Rome was the coolest."},
+        {"flag": "9/9a/Flag_of_Spain.svg", "greeting": "Hola", "description": "Spain - 1 week",
+         "name": "Spain", "notes": "Along with Rome, the Europe trip was really memorable because of this. We went to Madrid and Barcelona, where I saw La Sagrada Familia, a huge cathedral."},
     ];
 
-    // 3a. The OCS card grid adjusts its columns to the available space.
-
-    // 3b. Build grid items inside of our container for each row of data
+    // 4. Build grid items inside of our container for each row of data
     for (const location of living_in_the_world) {
-        // Create a grid cell for each location
         var gridItem = document.createElement("div");
-        gridItem.className = "ocs__grid-cell";
-        // Add "img" HTML tag for the flag
+        gridItem.className = "ocs__grid-cell flip-card";
+        gridItem.tabIndex = 0;                 // keyboard accessible
+        gridItem.setAttribute("role", "button");
+        gridItem.setAttribute("aria-label", location.name + " - click to flip");
+
+        var inner = document.createElement("div");
+        inner.className = "flip-inner";
+
+        // Front: flag, description, greeting
+        var front = document.createElement("div");
+        front.className = "flip-front";
+
         var img = document.createElement("img");
         img.className = "ocs__image-frame ocs__image-frame--thumbnail";
-        img.src = http_source + location.flag; // concatenate the source and flag
-        img.alt = location.flag + " Flag"; // add alt text for accessibility
+        img.src = http_source + location.flag;
+        img.alt = location.name + " Flag";
 
-        // Add "p" HTML tag for the description
         var description = document.createElement("p");
-        description.textContent = location.description; // extract the description
+        description.textContent = location.description;
 
-        // Add "p" HTML tag for the greeting
         var greeting = document.createElement("p");
-        greeting.textContent = location.greeting;  // extract the greeting
+        greeting.textContent = location.greeting;
 
-        // Append img and p HTML tags to the grid item DIV
-        gridItem.appendChild(img);
-        gridItem.appendChild(description);
-        gridItem.appendChild(greeting);
+        front.appendChild(img);
+        front.appendChild(description);
+        front.appendChild(greeting);
 
-        // Append the grid item DIV to the container DIV
+        // Back: your notes (read-only text)
+        var back = document.createElement("div");
+        back.className = "flip-back";
+        back.textContent = location.notes;
+
+        inner.appendChild(front);
+        inner.appendChild(back);
+        gridItem.appendChild(inner);
+
+        // Flip on click, Enter, or Space
+        gridItem.addEventListener("click", function () {
+            this.classList.toggle("flipped");
+        });
+        gridItem.addEventListener("keydown", function (event) {
+            if (event.key === "Enter" || event.key === " ") {
+                event.preventDefault();
+                this.classList.toggle("flipped");
+            }
+        });
+
         container.appendChild(gridItem);
     }
 </script>
 
-### Journey through Life
 
-Here is what I did at those places
+### About Me
 
-- 🏫 Lots of Elementary Schools in Tucson, LA, Honolulu, and Glendale (CA)
-- 🏫 Middle and High School in Glendale (CA), Hoover High graduated '77
-- 🎓 Glendale CA Community College, UCLA Extension, LA Wilshire Computer Tech School '77 to '79
-- ⛪ England, London Missionary for Church of Jesus Christ of Latter-day Saints '79 to '81
-- 💼 Culver City, Glendale CA founder at Ashton-Tate, original PC's dBase 2 and 3 '82 to '87
-- 🎓 Eugene Oregon Undergraduate CompSci Degree at University of Oregon (Go Ducks!) '89 to '91
-- 💼 Eugene Oregon, founder and owner @ Microniche `88, Point Control CAD CAM developer '91 to '96
-- 🏢 San Diego CA Qualcomm, Satellite Comm and 1st Mobile OS (BREW) '96 to '19
-- 👨‍🏫 San Diego CA Teacher of Computer Science @ Del Norte High School San Diego '19 to present
+ - 🎾 I enjoy tennis and pickleball
+ - 💻 I love doing CyberPatriot (cyber defense competition)
+ - 📖 I read a lot of manga and novels
+ - 🐻 I live in California, and have never lived outside of California
+ - 📺 In my spare time, I like to just relax and binge Netflix shows (suits is awesome)
 
-### Culture, Family, and Fun
+### Culture, Family, and Food
 
-Everything for me, as for many others, revolves around family and faith.
+ - I am Chinese and Vietnamese but like the Chinese side a teensy bit more
+ - I live in a family of four with no pets. I wish I had a cat though
+ - I don't really have a religion but some of my family is buddhist
+ - Favorite foods include pho, stir-fry noodles, and pretty much anything savory but not spicy
+ - I believe Chipotle is the best fast casual/fast food
 
-- My mother told me that I was Danish, English. and Irish, here is my researched [family tree]({{site.baseurl}}/images/about/familytree.png)
-- My family is pretty big as I have been married twice, my 1st wife passed away.  We have had 5 kids, 4 adopted by me, 1 biological.  Plus, there are three grandkids.  My name to my grandkids is Abuilito.
-- The gallery of pics has some of my family, fun, culture and faith memories.
-
-<comment>
-Gallery of Pics
-</comment>
-{% comment %}
-Assign the one-per-line front matter list for the gallery iteration.
-{% endcomment %}
-{% assign gallery_images = page.gallery_images %}
-<div class="ocs__grid ocs__grid--gallery">
-  {% comment %}
-  Render one OCS thumbnail for each filename in the list.{% endcomment %}
-  {% for image in gallery_images %}
-  <div class="ocs__grid-cell">
-    <div class="ocs__image-frame ocs__image-frame--cover ocs__image-frame--thumbnail">
-      <img src="{{site.baseurl}}/images/about/{{image}}" alt="Image {{forloop.index}}">
-    </div>
-  </div>
-  {% endfor %}
-</div>

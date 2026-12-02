@@ -156,6 +156,7 @@ I'm grateful for all the travel experiences I've been able to go on, but most of
  - I've also been lucky enough to go on a few cruises to Alaska and Hawaii, where I saw a bald eagle fly overhead and a volcano erupt.
 
 ### Gallery of Photos
+
 {% assign gallery_images = page.gallery_images %}
 <div class="ocs__grid ocs__grid--gallery">
   {% for image in gallery_images %}

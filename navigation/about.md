@@ -7,9 +7,12 @@ show_reading_time: false
 ---
 
 <!-- markdownlint-disable MD033 -->
+## Who am I?
+I am Samuel Ngo (pronounced "no"), but I go as Sam mostly.
 
 ## As a conversation Starter: 
 Here are some places I have been to (click on the boxes!)
+Pictures are from WikiMedia
 
 <div class="ocs__grid ocs__grid--card" id="grid_container">
     <!-- content will be added here by JavaScript -->
@@ -140,3 +143,12 @@ Here are some places I have been to (click on the boxes!)
  - Favorite foods include pho, stir-fry noodles, and pretty much anything savory but not spicy
  - I believe Chipotle is the best fast casual/fast food
 
+### Travelling
+I'm grateful for all the travel experiences I've been able to go on, but most of them were when I was younger.
+
+ - Over thanksgiving break, I went to China, and it was great seeing my other older relatives there. The culture was great and the family bonding was really fun. I took a lot of pictures there.
+ - Last Summer, I went on a Europe trip to Italy and Spain. I ate a lot of paella and gelato on that trip. The best part was seeing all the landmarks.
+ - Less recently, in 2023, I went to Japan during Spring Break. That was probably my favorite trip because I love the culture and community a lot in Japan, as well as the weather and views during that time.
+ - I've also been lucky enough to go on a few cruises to Alaska and Hawaii, where I saw a bald eagle fly overhead and a volcano erupt.
+
+### Gallery of Photos

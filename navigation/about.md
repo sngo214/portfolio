@@ -4,8 +4,12 @@ title: About
 permalink: /about/
 comments: true
 show_reading_time: false
+gallery_images:
+ - China1.jpg
+ - China2.jpg
+ - China3.jpg
+ - China4.jpg
 ---
-
 <!-- markdownlint-disable MD033 -->
 ## Who am I?
 I am Samuel Ngo (pronounced "no"), but I go as Sam mostly.

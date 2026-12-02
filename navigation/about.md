@@ -9,7 +9,16 @@ gallery_images:
  - China2.jpg
  - China3.jpg
  - China4.jpg
+ - Hawaii1.jpg
+ - Hawaii2.jpg
+ - Hawaii3.jpg
+ - Hawaii4.jpg
+ - EastCoast1.jpg
+ - EastCoast2.jpg
+ - EastCoast3.jpg
+ - EastCoast4.jpg
 ---
+
 <!-- markdownlint-disable MD033 -->
 ## Who am I?
 I am Samuel Ngo (pronounced "no"), but I go as Sam mostly.

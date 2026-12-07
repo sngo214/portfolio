@@ -1,0 +1,44 @@
+import GameControl from '@assets/js/GameEnginev1.1/essentials/GameControl.js';
+import GameEnvBackground from '@assets/js/GameEnginev1.1/essentials/GameEnvBackground.js';
+import ClickerGame from '@assets/js/GameEnginev1.1/essentials/ClickerGame.js';
+
+class GameLevelClicker {
+  static displayName = "My Clicker";
+
+  constructor(gameEnv) {
+    const path = gameEnv.path;
+    this.classes = [
+      {
+        class: GameEnvBackground,
+        data: { name: "Background", color: "#bae6fd" }
+      },
+      {
+        class: ClickerGame,
+        data: {
+          target: { name: "Grandma", src: path + "/hacks/cookie-clicker/assets/grandma.png" },
+          targetCount: 3,
+          targetSpeed: 1.5,
+          goalScore: 100,
+          winMessage: "You Win!",
+          powerUps: [
+            {
+              name: "Auto-Cookie",
+              src: path + "/hacks/cookie-clicker/assets/baseCookie.png",
+              cost: 10,
+              effect: "auto-click",
+              amount: 1
+            },
+            {
+              name: "Big Cookie",
+              src: path + "/hacks/cookie-clicker/assets/baseCookie.png",
+              cost: 10,
+              effect: "per-click",
+              amount: 1
+            }
+          ]
+        }
+      }
+    ];
+  }
+}
+export default GameLevelClicker;

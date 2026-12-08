@@ -16,7 +16,7 @@ class GameLevelPlatform {
       },
       {
         class: Barrier,
-        data: { id: "floor", x: 0, y: 0.92, width: 1, height: 0.08, visible: false }
+        data: { id: "floor", x: 0, y: 0.92, width: 1, height: 0.08, color: "rgba(23, 102, 198, 0.9)", borderColor: "rgba(12, 51, 99, 1)", visible: true }
       },
       {
         class: Barrier,
@@ -26,7 +26,8 @@ class GameLevelPlatform {
           y: 0.8,
           width: 0.22,
           height: 0.13,
-          color: "rgba(120, 72, 32, 0.9)",
+          color: "rgba(23, 102, 198, 0.9)",
+          borderColor: "rgba(12, 51, 99, 1)",
           visible: true
         }
       },
@@ -38,7 +39,8 @@ class GameLevelPlatform {
           y: 0.57,
           width: 0.04,
           height: 0.36,
-          color: "rgba(120, 72, 32, 0.9)",
+          color: "rgba(23, 102, 198, 0.9)",
+          borderColor: "rgba(12, 51, 99, 1)",
           visible: true
         }
       },
@@ -50,7 +52,7 @@ class GameLevelPlatform {
           y: 0.57,
           width: 0.1,
           height: 0.03,
-          color: "rgba(120, 72, 32, 0.9)",
+          color: "rgba(23, 102, 198, 0.9)",
           visible: true
         }
       },
@@ -62,7 +64,7 @@ class GameLevelPlatform {
           y: 0.79,
           width: 0.1,
           height: 0.02,
-          color: "rgba(120, 72, 32, 0.9)",
+          color: "rgba(23, 102, 198, 0.9)",
           visible: true
         }
       },
@@ -74,7 +76,7 @@ class GameLevelPlatform {
           y: 0.49,
           width: 0.12,
           height: 0.02,
-          color: "rgba(120, 72, 32, 0.9)",
+          color: "rgba(23, 102, 198, 0.9)",
           visible: true
         }
       },
@@ -86,7 +88,7 @@ class GameLevelPlatform {
           y: 0.4,
           width: 0.1,
           height: 0.04,
-          color: "rgba(120, 72, 32, 0.9)",
+          color: "rgba(23, 102, 198, 0.9)",
           visible: true
         }
       },
@@ -98,7 +100,7 @@ class GameLevelPlatform {
           y: 0.21,
           width: 0.15,
           height: 0.03,
-          color: "rgba(120, 72, 32, 0.9)",
+          color: "rgba(23, 102, 198, 0.9)",
           visible: true
         }
       },
@@ -110,7 +112,7 @@ class GameLevelPlatform {
           y: 0.2,
           width: 0.14,
           height: 0.04,
-          color: "rgba(120, 72, 32, 0.9)",
+          color: "rgba(23, 102, 198, 0.9)",
           visible: true
         }
       },
@@ -122,7 +124,7 @@ class GameLevelPlatform {
           y: 0.21,
           width: 0.06,
           height: 0.03,
-          color: "rgba(120, 72, 32, 0.9)",
+          color: "rgba(23, 102, 198, 0.9)",
           visible: true
         }
       },
@@ -134,7 +136,7 @@ class GameLevelPlatform {
           y: 0.21,
           width: 0.05,
           height: 0.79,
-          color: "rgba(120, 72, 32, 0.9)",
+          color: "rgba(23, 102, 198, 0.9)",
           visible: true
         }
       },
@@ -146,7 +148,7 @@ class GameLevelPlatform {
           y: 0.41,
           width: 0.09,
           height: 0.04,
-          color: "rgba(120, 72, 32, 0.9)",
+          color: "rgba(23, 102, 198, 0.9)",
           visible: true
         }
       },
@@ -158,7 +160,7 @@ class GameLevelPlatform {
           y: 0.41,
           width: 0.02,
           height: 0.25,
-          color: "rgba(120, 72, 32, 0.9)",
+          color: "rgba(23, 102, 198, 0.9)",
           visible: true
         }
       },
@@ -170,7 +172,7 @@ class GameLevelPlatform {
           y: 0.41,
           width: 0.02,
           height: 0.26,
-          color: "rgba(120, 72, 32, 0.9)",
+          color: "rgba(23, 102, 198, 0.9)",
           visible: true
         }
       },
@@ -182,7 +184,7 @@ class GameLevelPlatform {
           y: 0.66,
           width: 0.03,
           height: 0.05,
-          color: "rgba(120, 72, 32, 0.9)",
+          color: "rgba(23, 102, 198, 0.9)",
           visible: true
         }
       },
@@ -194,7 +196,7 @@ class GameLevelPlatform {
           y: 0.67,
           width: 0.03,
           height: 0.05,
-          color: "rgba(120, 72, 32, 0.9)",
+          color: "rgba(23, 102, 198, 0.9)",
           visible: true
         }
       },
@@ -206,7 +208,7 @@ class GameLevelPlatform {
           y: 0.88,
           width: 0.05,
           height: 0.12,
-          color: "rgba(120, 72, 32, 0.9)",
+          color: "rgba(23, 102, 198, 0.9)",
           visible: true
         }
       },
@@ -218,7 +220,7 @@ class GameLevelPlatform {
           y: 0.56,
           width: 0.1,
           height: 0.04,
-          color: "rgba(120, 72, 32, 0.9)",
+          color: "rgba(23, 102, 198, 0.9)",
           visible: true
         }
       },
@@ -230,7 +232,7 @@ class GameLevelPlatform {
           y: 0.2,
           width: 0.01,
           height: 0.04,
-          color: "rgba(120, 72, 32, 0.9)",
+          color: "rgba(23, 102, 198, 0.9)",
           visible: true
         }
       },
@@ -242,7 +244,7 @@ class GameLevelPlatform {
           y: 0.21,
           width: 0.01,
           height: 0.03,
-          color: "rgba(120, 72, 32, 0.9)",
+          color: "rgba(23, 102, 198, 0.9)",
           visible: true
         }
       },
@@ -254,7 +256,7 @@ class GameLevelPlatform {
           y: 0.72,
           width: 0.05,
           height: 0.04,
-          color: "rgba(120, 72, 32, 0.9)",
+          color: "rgba(23, 102, 198, 0.9)",
           visible: true
         }
       },
@@ -266,7 +268,7 @@ class GameLevelPlatform {
           y: 0.49,
           width: 0.03,
           height: 0.05,
-          color: "rgba(120, 72, 32, 0.9)",
+          color: "rgba(23, 102, 198, 0.9)",
           visible: true
         }
       },

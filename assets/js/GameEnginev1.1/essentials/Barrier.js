@@ -43,6 +43,7 @@ class Barrier extends GameObject {
         this.relativeHeight = hVal;
         
         this.color = data.color || 'rgba(255, 0, 0, 0.3)';
+        this.borderColor = data.borderColor || 'rgba(12, 51, 99, 1)';
         this.visible = data.visible !== undefined ? data.visible : true;
         this.hitbox = data.hitbox || { widthPercentage: 0.0, heightPercentage: 0.0 };
         this.collisionShape = 'rectangle';
@@ -75,7 +76,7 @@ class Barrier extends GameObject {
         if (!this.visible) return;
         this.ctx.fillStyle = this.color;
         this.ctx.fillRect(0, 0, this.canvas.width, this.canvas.height);
-        this.ctx.strokeStyle = 'rgba(225, 0, 0, 0.8)';
+        this.ctx.strokeStyle = this.borderColor;
         this.ctx.lineWidth = 2;
         this.ctx.strokeRect(0, 0, this.canvas.width, this.canvas.height);
     }

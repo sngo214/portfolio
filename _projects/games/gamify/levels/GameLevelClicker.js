@@ -10,7 +10,7 @@ class GameLevelClicker {
     this.classes = [
       {
         class: GameEnvBackground,
-        data: { name: "Background", color: "#bae6fd" }
+        data: { name: "Background", src: path + "/hacks/cookie-clicker/assets/background.jpg" }
       },
       {
         class: ClickerGame,
@@ -18,18 +18,18 @@ class GameLevelClicker {
           target: { name: "Grandma", src: path + "/hacks/cookie-clicker/assets/grandma.png" },
           targetCount: 1,
           targetSpeed: 1.5,
-          goalScore: 100,
-          winMessage: "You Win!",
+          goalScore: 1000,
+          winMessage: "You saved Christmas!",
           powerUps: [
             {
-              name: "Auto-Cookie",
-              src: path + "/hacks/cookie-clicker/assets/baseCookie.png",
+              name: "Faster Baking",
+              src: path + "/hacks/cookie-clicker/assets/grandma.png",
               cost: 10,
               effect: "auto-click",
               amount: 1
             },
             {
-              name: "Big Cookie",
+              name: "More Ornaments",
               src: path + "/hacks/cookie-clicker/assets/baseCookie.png",
               cost: 10,
               effect: "per-click",

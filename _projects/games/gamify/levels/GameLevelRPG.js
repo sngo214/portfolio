@@ -6,7 +6,7 @@ import SplineBarrier from '@assets/js/GameEnginev1.1/essentials/SplineBarrier.js
 
 
 class GameLevelBuilder {
-  static displayName = "My Game";
+  static displayName = "Space RPG";
 
   constructor(gameEnv) {
     const path = gameEnv.path;

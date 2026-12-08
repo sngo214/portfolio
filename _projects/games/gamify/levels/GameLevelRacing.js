@@ -5,7 +5,7 @@ import LapRace from '@assets/js/GameEnginev1.1/essentials/LapRace.js';
 import SplineBarrier from '@assets/js/GameEnginev1.1/essentials/SplineBarrier.js';
 
 class GameLevelRacing {
-  static displayName = "My Race";
+  static displayName = "Racing Game";
 
   constructor(gameEnv) {
     const path = gameEnv.path;

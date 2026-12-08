@@ -3,7 +3,7 @@ import GameEnvBackground from '@assets/js/GameEnginev1.1/essentials/GameEnvBackg
 import ClickerGame from '@assets/js/GameEnginev1.1/essentials/ClickerGame.js';
 
 class GameLevelClicker {
-  static displayName = "My Clicker";
+  static displayName = "Holiday Clicker";
 
   constructor(gameEnv) {
     const path = gameEnv.path;
@@ -16,7 +16,7 @@ class GameLevelClicker {
         class: ClickerGame,
         data: {
           target: { name: "Grandma", src: path + "/hacks/cookie-clicker/assets/grandma.png" },
-          targetCount: 3,
+          targetCount: 1,
           targetSpeed: 1.5,
           goalScore: 100,
           winMessage: "You Win!",

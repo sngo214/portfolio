@@ -5,14 +5,14 @@ import PlayerPlatformer from '@assets/js/GameEnginev1.1/essentials/PlayerPlatfor
 import PlatformChallenge from '@assets/js/GameEnginev1.1/essentials/PlatformChallenge.js';
 
 class GameLevelPlatform {
-  static displayName = "Test Platformer";
+  static displayName = "Snowy Platformer";
 
   constructor(gameEnv) {
     const path = gameEnv.path;
     this.classes = [
       {
         class: GameEnvBackground,
-        data: { name: "Planet", src: path + "/images/projects/gamify/platformer/backgrounds/planet.jpg" }
+        data: { name: "Planet", src: path + "/images/projects/gamify/platformer/backgrounds/winter.png" }
       },
       {
         class: Barrier,
@@ -375,7 +375,7 @@ class GameLevelPlatform {
           ],
           enemies: [
             {
-              src: path + "/images/projects/gamify/platformer/sprites/alien.png",
+              src: path + "/images/projects/gamify/platformer/sprites/penguin.png",
               x: 0.25,
               y: 0.76,
               pixels: { width: 444, height: 640 },
@@ -384,7 +384,7 @@ class GameLevelPlatform {
               patrol: 0.08
             },
             {
-              src: path + "/images/projects/gamify/platformer/sprites/alien.png",
+              src: path + "/images/projects/gamify/platformer/sprites/penguin.png",
               x: 0.48,
               y: 0.54,
               pixels: { width: 444, height: 640 },
@@ -393,7 +393,7 @@ class GameLevelPlatform {
               patrol: 0.08
             },
             {
-              src: path + "/images/projects/gamify/platformer/sprites/alien.png",
+              src: path + "/images/projects/gamify/platformer/sprites/snowman.png",
               x: 0.05,
               y: 0.37,
               pixels: { width: 444, height: 640 },
@@ -402,7 +402,7 @@ class GameLevelPlatform {
               patrol: 0.08
             },
             {
-              src: path + "/images/projects/gamify/platformer/sprites/alien.png",
+              src: path + "/images/projects/gamify/platformer/sprites/snowman.png",
               x: 0.22,
               y: 0.18,
               pixels: { width: 444, height: 640 },
@@ -411,7 +411,7 @@ class GameLevelPlatform {
               patrol: 0.08
             },
             {
-              src: path + "/images/projects/gamify/platformer/sprites/alien.png",
+              src: path + "/images/projects/gamify/platformer/sprites/penguin.png",
               x: 0.46,
               y: 0.16,
               pixels: { width: 444, height: 640 },
@@ -420,7 +420,7 @@ class GameLevelPlatform {
               patrol: 0.08
             },
             {
-              src: path + "/images/projects/gamify/platformer/sprites/alien.png",
+              src: path + "/images/projects/gamify/platformer/sprites/snowman.png",
               x: 0.83,
               y: 0.38,
               pixels: { width: 444, height: 640 },
@@ -429,7 +429,7 @@ class GameLevelPlatform {
               patrol: 0.08
             },
             {
-              src: path + "/images/projects/gamify/platformer/sprites/alien.png",
+              src: path + "/images/projects/gamify/platformer/sprites/snowman.png",
               x: 0.94,
               y: 0.53,
               pixels: { width: 444, height: 640 },

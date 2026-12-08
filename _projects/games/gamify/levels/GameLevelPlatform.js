@@ -1,8 +1,8 @@
-import GameControl from '/assets/js/GameEnginev1.1/essentials/GameControl.js';
-import GameEnvBackground from '/assets/js/GameEnginev1.1/essentials/GameEnvBackground.js';
-import Barrier from '/assets/js/GameEnginev1.1/essentials/Barrier.js';
-import PlayerPlatformer from '/assets/js/GameEnginev1.1/essentials/PlayerPlatformer.js';
-import PlatformChallenge from '/assets/js/GameEnginev1.1/essentials/PlatformChallenge.js';
+import GameControl from '@assets/js/GameEnginev1.1/essentials/GameControl.js';
+import GameEnvBackground from '@assets/js/GameEnginev1.1/essentials/GameEnvBackground.js';
+import Barrier from '@assets/js/GameEnginev1.1/essentials/Barrier.js';
+import PlayerPlatformer from '@assets/js/GameEnginev1.1/essentials/PlayerPlatformer.js';
+import PlatformChallenge from '@assets/js/GameEnginev1.1/essentials/PlatformChallenge.js';
 
 class GameLevelPlatform {
   static displayName = "Test Platformer";
@@ -288,7 +288,7 @@ class GameLevelPlatform {
           hitbox: { widthPercentage: 0.2, heightPercentage: 0.2 },
           keypress: { up: 87, left: 65, down: 83, right: 68 },
           gravityAcceleration: 0.5,
-          jumpVelocity: 10
+          jumpVelocity: 12
         }
       },
       {

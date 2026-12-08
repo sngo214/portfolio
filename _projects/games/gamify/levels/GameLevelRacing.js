@@ -60,7 +60,7 @@ class GameLevelRacing {
         data: {
           id: "barrier-4",
           coordinateSpace: "normalized",
-          visible: true,
+          visible: false,
           splinePoints: [
             { x: 0.2528, y: 0.5099 },
             { x: 0.2439, y: 0.441 },
@@ -138,7 +138,7 @@ class GameLevelRacing {
         data: {
           id: "barrier-5",
           coordinateSpace: "normalized",
-          visible: true,
+          visible: false,
           splinePoints: [
             { x: 0.4198, y: 0.93 },
             { x: 0.2788, y: 0.9376 },
@@ -189,7 +189,7 @@ class GameLevelRacing {
         data: {
           id: "barrier-6",
           coordinateSpace: "normalized",
-          visible: true,
+          visible: false,
           splinePoints: [
             { x: 0.5324, y: 0.129 },
             { x: 0.6013, y: 0.1392 },

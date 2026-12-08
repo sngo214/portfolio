@@ -1,8 +1,8 @@
-import GameControl from '/assets/js/GameEnginev1.1/essentials/GameControl.js';
-import GameEnvBackground from '/assets/js/GameEnginev1.1/essentials/GameEnvBackground.js';
-import Player from '/assets/js/GameEnginev1.1/essentials/Player.js';
-import Npc from '/assets/js/GameEnginev1.1/essentials/Npc.js';
-import SplineBarrier from '/assets/js/GameEnginev1.1/essentials/SplineBarrier.js';
+import GameControl from '@assets/js/GameEnginev1.1/essentials/GameControl.js';
+import GameEnvBackground from '@assets/js/GameEnginev1.1/essentials/GameEnvBackground.js';
+import Player from '@assets/js/GameEnginev1.1/essentials/Player.js';
+import Npc from '@assets/js/GameEnginev1.1/essentials/Npc.js';
+import SplineBarrier from '@assets/js/GameEnginev1.1/essentials/SplineBarrier.js';
 
 
 class GameLevelBuilder {
@@ -12,11 +12,11 @@ class GameLevelBuilder {
     const path = gameEnv.path;
     const backgroundData = {
       name: "Alien Planet",
-      src: path + "/images/projects/gamify/gamebuilderbg/alien_planet.jpg"
+      src: path + "/images/projects/gamify/gamebuilder/bg/alien_planet.jpg"
     };
     const playerData = {
       id: "player",
-      src: path + "/images/projects/gamify/gamebuildersprites/kirby.png",
+      src: path + "/images/projects/gamify/gamebuilder/sprites/kirby.png",
       SCALE_FACTOR: 6,
       STEP_FACTOR: 1000,
       ANIMATION_FPS: 8,
@@ -36,7 +36,7 @@ class GameLevelBuilder {
     const npcData1 = {
       id: "npc-2_big_spinning_ship",
       greeting: "Ahh! Help! I can't stop spinning!",
-      src: path + "/images/projects/gamify/gamebuildersprites/pew.png",
+      src: path + "/images/projects/gamify/gamebuilder/sprites/pew.png",
       SCALE_FACTOR: 5,
       ANIMATION_FPS: 8,
       INIT_POSITION: { x: 0.35, y: 0.65 },
@@ -47,7 +47,7 @@ class GameLevelBuilder {
     const npcData2 = {
       id: "npc-3_chill_guy",
       greeting: "I'm a chill guy.",
-      src: path + "/images/projects/gamify/gamebuildersprites/chillguy.png",
+      src: path + "/images/projects/gamify/gamebuilder/sprites/chillguy.png",
       SCALE_FACTOR: 5,
       ANIMATION_FPS: 8,
       INIT_POSITION: { x: 0.55, y: 0.65 },
@@ -58,7 +58,7 @@ class GameLevelBuilder {
     const npcData3 = {
       id: "npc-4_astroman",
       greeting: "I've been stuck here for 4 years.",
-      src: path + "/images/projects/gamify/gamebuildersprites/astro.png",
+      src: path + "/images/projects/gamify/gamebuilder/sprites/astro.png",
       SCALE_FACTOR: 5,
       ANIMATION_FPS: 8,
       INIT_POSITION: { x: 0.51, y: 0.27 },

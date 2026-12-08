@@ -1,8 +1,8 @@
-import GameControl from '/assets/js/GameEnginev1.1/essentials/GameControl.js';
-import GameEnvBackground from '/assets/js/GameEnginev1.1/essentials/GameEnvBackground.js';
-import PlayerDriver from '/assets/js/GameEnginev1.1/essentials/PlayerDriver.js';
-import LapRace from '/assets/js/GameEnginev1.1/essentials/LapRace.js';
-import SplineBarrier from '/assets/js/GameEnginev1.1/essentials/SplineBarrier.js';
+import GameControl from '@assets/js/GameEnginev1.1/essentials/GameControl.js';
+import GameEnvBackground from '@assets/js/GameEnginev1.1/essentials/GameEnvBackground.js';
+import PlayerDriver from '@assets/js/GameEnginev1.1/essentials/PlayerDriver.js';
+import LapRace from '@assets/js/GameEnginev1.1/essentials/LapRace.js';
+import SplineBarrier from '@assets/js/GameEnginev1.1/essentials/SplineBarrier.js';
 
 class GameLevelRacing {
   static displayName = "My Race";

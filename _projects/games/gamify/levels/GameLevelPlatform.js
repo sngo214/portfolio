@@ -432,9 +432,9 @@ class GameLevelPlatform {
               patrol: 0.08
             },
             {
-              src: path + "/images/projects/gamify/platformer/sprites/penguin.png",
+              src: path + "/images/projects/gamify/platformer/sprites/penguin .png",
               x: 0.46,
-              y: 0.16,
+              y: 0.18,
               pixels: { width: 444, height: 640 },
               name: "Enemy",
               size: 0.12,

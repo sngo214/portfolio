@@ -6,13 +6,13 @@ import SplineBarrier from '@assets/js/GameEnginev1.1/essentials/SplineBarrier.js
 
 
 class GameLevelBuilder {
-  static displayName = "Space RPG";
+  static displayName = "Winter RPG";
 
   constructor(gameEnv) {
     const path = gameEnv.path;
     const backgroundData = {
-      name: "Alien Planet",
-      src: path + "/images/projects/gamify/gamebuilder/bg/alien_planet.jpg"
+      name: "Snowy Mountainsmakek",
+      src: "https://images.wallpapersden.com/image/download/forest-snowy-winter-mountains_bGdoZWuUmZqaraWkpJRobWllrWdma2U.jpg"
     };
     const playerData = {
       id: "player",
@@ -50,7 +50,7 @@ class GameLevelBuilder {
       src: path + "/images/projects/gamify/gamebuilder/sprites/chillguy.png",
       SCALE_FACTOR: 5,
       ANIMATION_FPS: 8,
-      INIT_POSITION: { x: 0.55, y: 0.65 },
+      INIT_POSITION: { x: 0.5, y: 0.65 },
       orientation: { rows: 4, columns: 3 },
       down: { row: 0, start: 0, columns: 3 },
       hitbox: { widthPercentage: 0.1, heightPercentage: 0.2 }
@@ -61,7 +61,7 @@ class GameLevelBuilder {
       src: path + "/images/projects/gamify/gamebuilder/sprites/astro.png",
       SCALE_FACTOR: 5,
       ANIMATION_FPS: 8,
-      INIT_POSITION: { x: 0.51, y: 0.27 },
+      INIT_POSITION: { x: 0.75, y: 0.85 },
       orientation: { rows: 4, columns: 4 },
       down: { row: 0, start: 0, columns: 3 },
       hitbox: { widthPercentage: 0.1, heightPercentage: 0.2 }
@@ -69,24 +69,16 @@ class GameLevelBuilder {
 
 
     const barrierData1 = {
-      id: "barrier-9",
+      id: "barrier-13",
       coordinateSpace: "normalized",
-      splinePoints: [{"x":0.3079,"y":0.6902},{"x":0.3079,"y":0.8152},{"x":0.3493,"y":0.9325},{"x":0.4352,"y":0.9325},{"x":0.5211,"y":0.93},{"x":0.5981,"y":0.8534},{"x":0.6078,"y":0.731},{"x":0.607,"y":0.6392}]
+      visible: false,
+      splinePoints: [{"x":0.0024,"y":0.7871},{"x":0.0324,"y":0.7922},{"x":0.0673,"y":0.8024},{"x":0.1053,"y":0.8126},{"x":0.141,"y":0.7999},{"x":0.171,"y":0.8101},{"x":0.205,"y":0.8075},{"x":0.2318,"y":0.8024},{"x":0.2464,"y":0.805},{"x":0.2512,"y":0.7616},{"x":0.2577,"y":0.7233},{"x":0.2853,"y":0.7106},{"x":0.3128,"y":0.7055},{"x":0.3436,"y":0.7055},{"x":0.3679,"y":0.6902},{"x":0.4068,"y":0.6902},{"x":0.4408,"y":0.7004},{"x":0.4878,"y":0.7157},{"x":0.5162,"y":0.7182},{"x":0.5446,"y":0.7259},{"x":0.5737,"y":0.731},{"x":0.5997,"y":0.731},{"x":0.59,"y":0.6953},{"x":0.6062,"y":0.6851},{"x":0.6305,"y":0.6876},{"x":0.6596,"y":0.7004},{"x":0.6823,"y":0.7106},{"x":0.6807,"y":0.7361},{"x":0.7212,"y":0.7412},{"x":0.7618,"y":0.754},{"x":0.8201,"y":0.7565},{"x":0.8809,"y":0.7616},{"x":0.8809,"y":0.7616},{"x":0.9335,"y":0.7667},{"x":0.9854,"y":0.782},{"x":0.9968,"y":0.782}]
     };
     const barrierData2 = {
-      id: "barrier-10",
+      id: "barrier-14",
       coordinateSpace: "normalized",
-      splinePoints: [{"x":0.3096,"y":0.4113},{"x":0.3185,"y":0.2939},{"x":0.3452,"y":0.1868},{"x":0.4019,"y":0.1485},{"x":0.4708,"y":0.1511},{"x":0.5357,"y":0.1638},{"x":0.5746,"y":0.2378},{"x":0.5956,"y":0.3679},{"x":0.6013,"y":0.4342}]
-    };
-    const barrierData3 = {
-      id: "barrier-11",
-      coordinateSpace: "normalized",
-      splinePoints: [{"x":0.3079,"y":0.6893},{"x":0.3039,"y":0.9904},{"x":0.6094,"y":0.9929},{"x":0.6078,"y":0.6358}]
-    };
-    const barrierData4 = {
-      id: "barrier-12",
-      coordinateSpace: "normalized",
-      splinePoints: [{"x":0.3096,"y":0.4062},{"x":0.3079,"y":0.0082},{"x":0.5972,"y":0.0082},{"x":0.6013,"y":0.4317}]
+      visible: false,
+      splinePoints: [{"x":0.0016,"y":0.4963},{"x":0.0308,"y":0.4963},{"x":0.0656,"y":0.5269},{"x":0.0891,"y":0.5244},{"x":0.107,"y":0.5193},{"x":0.1297,"y":0.5575},{"x":0.1507,"y":0.5575},{"x":0.1637,"y":0.5167},{"x":0.1734,"y":0.5601},{"x":0.1994,"y":0.5422},{"x":0.235,"y":0.532},{"x":0.2609,"y":0.532},{"x":0.282,"y":0.532},{"x":0.299,"y":0.532},{"x":0.3225,"y":0.5269},{"x":0.3436,"y":0.5397},{"x":0.3712,"y":0.5422},{"x":0.3914,"y":0.5524},{"x":0.419,"y":0.5601},{"x":0.4473,"y":0.583},{"x":0.4854,"y":0.5728},{"x":0.5065,"y":0.5626},{"x":0.5438,"y":0.5856},{"x":0.5737,"y":0.583},{"x":0.6029,"y":0.5907},{"x":0.6086,"y":0.6417},{"x":0.6143,"y":0.6902},{"x":0.6191,"y":0.7157}]
     };
 
 
@@ -97,9 +89,7 @@ class GameLevelBuilder {
       { class: Npc, data: npcData2 },
       { class: Npc, data: npcData3 },
       { class: SplineBarrier, data: barrierData1 },
-      { class: SplineBarrier, data: barrierData2 },
-      { class: SplineBarrier, data: barrierData3 },
-      { class: SplineBarrier, data: barrierData4 }
+      { class: SplineBarrier, data: barrierData2 }
     ];
   }
 }

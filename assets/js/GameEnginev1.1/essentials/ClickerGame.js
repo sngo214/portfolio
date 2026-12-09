@@ -77,7 +77,7 @@ export default class ClickerGame extends GameObject {
   /** Target diameter in pixels: smaller when there are more of them. */
   get targetSize() {
     const space = Math.min(this.gameEnv.innerWidth, this.playHeight);
-    return space * Math.min(0.35, 0.7 / Math.sqrt(this.targets.length));
+    return space * Math.min(0.5, 0.7 / Math.sqrt(this.targets.length));
   }
 
   addPoints(amount) {
@@ -159,6 +159,7 @@ export default class ClickerGame extends GameObject {
     if (this.points < powerUp.cost) return false;
     this.points -= powerUp.cost;
     powerUp.owned++;
+    powerUp.cost = Math.ceil(powerUp.cost * (powerUp.costGrowth || 1.5));
     return true;
   }
 

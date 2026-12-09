@@ -17,7 +17,7 @@ class GameLevelClicker {
         data: {
           target: { name: "Grandma", src: path + "/hacks/cookie-clicker/assets/grandma.png" },
           targetCount: 1,
-          targetSpeed: 1.5,
+          targetSpeed: 1,
           goalScore: 1000,
           winMessage: "You saved Christmas!",
           powerUps: [
@@ -25,6 +25,7 @@ class GameLevelClicker {
               name: "Faster Baking",
               src: path + "/hacks/cookie-clicker/assets/grandma.png",
               cost: 10,
+              costGrowth: 1.3,
               effect: "auto-click",
               amount: 1
             },
@@ -32,6 +33,7 @@ class GameLevelClicker {
               name: "More Ornaments",
               src: path + "/hacks/cookie-clicker/assets/baseCookie.png",
               cost: 10,
+              costGrowth: 2,
               effect: "per-click",
               amount: 1
             }

@@ -11,7 +11,7 @@ class GameLevelBuilder {
   constructor(gameEnv) {
     const path = gameEnv.path;
     const backgroundData = {
-      name: "Snowy Mountainsmakek",
+      name: "Snowy Mountains",
       src: "https://images.wallpapersden.com/image/download/forest-snowy-winter-mountains_bGdoZWuUmZqaraWkpJRobWllrWdma2U.jpg"
     };
     const playerData = {

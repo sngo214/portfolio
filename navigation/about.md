@@ -67,10 +67,6 @@ Flags are made using WikiMedia images
     `;
     document.head.appendChild(style);
 
-<comment>
-Flag source images below
-</comment>
-
     var http_source = "https://upload.wikimedia.org/wikipedia/commons/";
     var living_in_the_world = [
         {"flag": "a/a4/Flag_of_the_United_States.svg", "greeting": "Hey", "description": "United States - forever",
@@ -87,9 +83,7 @@ Flag source images below
          "name": "Spain", "notes": "Along with Rome, the Europe trip was really memorable because of this. We went to Madrid and Barcelona, where I saw La Sagrada Familia, a huge cathedral."},
     ];
 
-<comment>
-Flipping Mechanic for the flags
-</comment>
+
 
     for (const location of living_in_the_world) {
         var gridItem = document.createElement("div");
@@ -140,10 +134,6 @@ Flipping Mechanic for the flags
         container.appendChild(gridItem);
     }
 </script>
-
-<comment>
-Fun information about me!
-</comment>
 
 ### About Me
 

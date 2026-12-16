@@ -25,16 +25,15 @@ I am Samuel Ngo (pronounced "no"), but I go as Sam mostly.
 
 ## As a conversation Starter: 
 Here are some places I have been to (click on the boxes!)
-Pictures are from WikiMedia
+
+<comment>
+Flags are made using WikiMedia images
+</comment>
 
 <div class="ocs__grid ocs__grid--card" id="grid_container">
-    <!-- content will be added here by JavaScript -->
 </div>
 <script>
-    // 1. Make a connection to the HTML container defined in the HTML div
     var container = document.getElementById("grid_container");
-
-    // 2. Styles for the flip effect (kept here so the script is self-contained)
     var style = document.createElement("style");
     style.textContent = `
         .flip-card { perspective: 1000px; cursor: pointer; min-height: 240px; }
@@ -68,7 +67,10 @@ Pictures are from WikiMedia
     `;
     document.head.appendChild(style);
 
-    // 3. Data rows. Put your info in "notes" (use \n for a new line).
+<comment>
+Flag source images below
+</comment>
+
     var http_source = "https://upload.wikimedia.org/wikipedia/commons/";
     var living_in_the_world = [
         {"flag": "a/a4/Flag_of_the_United_States.svg", "greeting": "Hey", "description": "United States - forever",
@@ -85,7 +87,10 @@ Pictures are from WikiMedia
          "name": "Spain", "notes": "Along with Rome, the Europe trip was really memorable because of this. We went to Madrid and Barcelona, where I saw La Sagrada Familia, a huge cathedral."},
     ];
 
-    // 4. Build grid items inside of our container for each row of data
+<comment>
+Flipping Mechanic for the flags
+</comment>
+
     for (const location of living_in_the_world) {
         var gridItem = document.createElement("div");
         gridItem.className = "ocs__grid-cell flip-card";
@@ -96,7 +101,6 @@ Pictures are from WikiMedia
         var inner = document.createElement("div");
         inner.className = "flip-inner";
 
-        // Front: flag, description, greeting
         var front = document.createElement("div");
         front.className = "flip-front";
 
@@ -115,7 +119,6 @@ Pictures are from WikiMedia
         front.appendChild(description);
         front.appendChild(greeting);
 
-        // Back: your notes (read-only text)
         var back = document.createElement("div");
         back.className = "flip-back";
         back.textContent = location.notes;
@@ -124,7 +127,6 @@ Pictures are from WikiMedia
         inner.appendChild(back);
         gridItem.appendChild(inner);
 
-        // Flip on click, Enter, or Space
         gridItem.addEventListener("click", function () {
             this.classList.toggle("flipped");
         });
@@ -139,6 +141,9 @@ Pictures are from WikiMedia
     }
 </script>
 
+<comment>
+Fun information about me!
+</comment>
 
 ### About Me
 
@@ -165,6 +170,11 @@ I'm grateful for all the travel experiences I've been able to go on, but most of
  - I've also been lucky enough to go on a few cruises to Alaska and Hawaii, where I saw a bald eagle fly overhead and a volcano erupt.
 
 ### Gallery of Photos
+<comment>
+Gallery of Pictures (all of them are taken by me/have me in it)
+</comment>
+
+
 
 {% assign gallery_images = page.gallery_images %}
 <div class="ocs__grid ocs__grid--gallery">
